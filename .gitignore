@@ -1,0 +1,3 @@
+server_performance_stat/cpu_status.sh
+server_performance_stat/disk_status.sh
+server_performance_stat/ram_status.sh
