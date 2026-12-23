@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -euo pipefail
+
 input_dir=""
 output_dir=""
 
